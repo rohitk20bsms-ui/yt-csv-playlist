@@ -41,6 +41,7 @@ This tool is intentionally simple and easy to modify.
 
 ---
 
+---
 ## CSV format
 
 The playlist is stored as a standard CSV file:
@@ -48,6 +49,9 @@ The playlist is stored as a standard CSV file:
 ```csv
 Song Name,Artist,Link-YT,Release year
 Blinding Lights,The Weeknd,https://www.youtube.com/watch?v=4NRXx6U8ABQ,2019
+```
+
+---
 
 ## (Optional) Virtual environment
 
@@ -60,5 +64,8 @@ python -m venv .venv
 source .venv/bin/activate   # Linux/macOS
 .venv\Scripts\activate      # Windows
 pip install -r requirements.txt
+
+
+
 
 
